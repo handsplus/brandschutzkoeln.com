@@ -193,6 +193,15 @@ const OCTOBER_2026_PUBLICATIONS: Record<string, string> = {
   "standardgebaeude-sonderbau-bauo-nrw-2026": "2026-10-18",
 };
 
+/** Wochenplan Okt/Nov 2026 – 5 Artikel ab 28.10. (lokal / nach Freigabe). */
+const OKT_NOV_2026_WOCHENPLAN: Record<string, string> = {
+  "pfleber-nrw-2026-aenderungen-pflege-betreuungsrichtlinie": "2026-10-28",
+  "sicherheitskategorien-indbaurl-nrw-k1-k4": "2026-11-04",
+  "schiebleiter-zweiter-rettungsweg-bestand-nrw": "2026-11-11",
+  "raumgruppe-wohn-pflege-bereich-pfleber-nrw": "2026-11-18",
+  "feuerloeschanlage-pflegeeinrichtung-pfleber-7-8-nrw": "2026-11-25",
+};
+
 /** Juli 2026 – Hub Entrauchung + Recht-&-Praxis (nur qualitätsgeprüfte Artikel). */
 const JULY_2026_PUBLICATIONS: Record<string, string> = {
   "entrauchung-rauchableitung-bauo-sbauvo-nrw": "2026-07-02",
@@ -362,6 +371,7 @@ const PUBLICATION_DATE_OVERRIDES: Record<string, string> = {
   ...JULY_2026_PUBLICATIONS,
   ...AUGUST_2026_PUBLICATIONS,
   ...OCTOBER_2026_PUBLICATIONS,
+  ...OKT_NOV_2026_WOCHENPLAN,
 };
 
 export function getRatgeberPublishedAt(slug: string): string | undefined {

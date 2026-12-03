@@ -50,6 +50,7 @@ import { RATGEBER_ARTICLES_FEUERWEHRPLAENE } from "./ratgeber-articles-feuerwehr
 import { RATGEBER_ARTICLES_SICHERHEITSBELEUCHTUNG } from "./ratgeber-articles-sicherheitsbeleuchtung";
 import { RATGEBER_ARTICLES_2025 } from "./ratgeber-articles-2025";
 import { RATGEBER_ARTICLES_BAUO_NRW_NOVELLE_2026 } from "./ratgeber-articles-bauo-nrw-novelle-2026";
+import { RATGEBER_ARTICLES_WOCHENPLAN_OKT_NOV_2026 } from "./ratgeber-articles-wochenplan-okt-nov-2026";
 import { applyRatgeberPublishedDates } from "./ratgeber-published-dates";
 
 export type { RatgeberArticle, RatgeberSection } from "./ratgeber-types";
@@ -2707,6 +2708,7 @@ export const RATGEBER_ARTICLES: RatgeberArticle[] = applyRatgeberPublishedDates(
   ...RATGEBER_ARTICLES_BESTANDSSCHUTZ,
   ...RATGEBER_ARTICLES_2025,
   ...RATGEBER_ARTICLES_BAUO_NRW_NOVELLE_2026,
+  ...RATGEBER_ARTICLES_WOCHENPLAN_OKT_NOV_2026,
 ]);
 
 export function getRatgeberArticle(slug: string): RatgeberArticle | undefined {
